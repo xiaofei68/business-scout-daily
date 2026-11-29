@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>商机侦察日报 · 2026-11-28</title>
+<title>商机侦察日报 · 2026-11-29</title>
 <style>
   :root {
     --bg: #f7f7f5; --card: #ffffff; --ink: #1f2328; --sub: #57606a;
@@ -50,13 +50,15 @@
   }
   .risk strong { color: #fff; }
   table.status { width: 100%; border-collapse: collapse; font-size: .9rem; margin-top: 10px; background: var(--card); border-radius: 10px; overflow: hidden; }
-  table.status th, table.status td { padding: 9px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+  table.status th, table.status td { padding: 9px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
   table.status th { background: #f0efeb; font-weight: 700; }
   .ok { color: var(--good); font-weight: 700; }
   .mid { color: var(--warn); font-weight: 700; }
   .no { color: var(--bad); font-weight: 700; }
   .carry { font-size: .92rem; color: var(--sub); background: var(--card); border: 1px dashed var(--line); border-radius: 12px; padding: 16px 20px; margin-bottom: 18px; }
   .carry b { color: var(--ink); }
+  .carry ol { padding-left: 20px; }
+  .carry li { margin-bottom: 8px; }
   footer { margin-top: 40px; color: var(--sub); font-size: .8rem; text-align: center; }
   @media (max-width: 620px) {
     dl { grid-template-columns: 1fr; }
@@ -70,263 +72,188 @@
 
 <header>
   <div class="kicker">Business Scout Daily</div>
-  <h1>商机侦察日报 · 2026-11-28</h1>
-  <div class="meta">观察日期：<b>2026-11-28</b>（北京时间 08:00–08:30）· 数据来源：各平台公开页面/接口实时抓取 · 未标注「估算」的互动数据均为本次真实抓取 · 全部来源链接发布前已验证可访问</div>
+  <h1>商机侦察日报 · 2026-11-29</h1>
+  <div class="meta">观察日期：<b>2026-11-29</b>（北京时间 08:00–08:45）· 数据来源：各平台公开页面/接口实时抓取 · 未标注「估算」的互动数据均为本次真实抓取 · 来源链接发布前已验证（标注例外）</div>
 </header>
 
 <div class="notice">
-  平台采集状态：B站 ✅（全站排行榜100条 + 搜索8组，浏览器桥接DOM）/ 知乎 ✅（热榜50条，公开镜像）/ 抖音 ✅（热点视频25条 + 热榜50条）/ Product Hunt ✅（今日榜18条 + 昨日/上周/上月榜）/ YouTube ✅（热门榜22条）/ Hacker News ✅（首页30条 + 搜索3组）/ 小红书 ✅（游客态发现页28条，搜索登录墙）/ Reddit ❌（网络安全策略拦截，四种方式失败）/ X ❌（登录墙）。本日最大新信号：<b>B站「AI全民制作人」3条视频进全站前20（最高1161.2万播放）</b>，叠加知乎热榜「AI短剧融脸维权」133万热度 + Product Hunt AI视频产品连续登顶上月/今日榜——AI 短剧/产品视频已从「概念」进入「规模化 + 争议」阶段，代制作与培训窗口打开。
+  平台采集状态：B站 ✅（全站热门榜50条 + 搜索14组）/ 知乎 ✅（热榜50条；搜索接口需登录未采集）/ 抖音 ✅（热榜50条）/ Product Hunt ✅（今日榜16条 + 昨日/上周/上月榜，浏览器桥接）/ YouTube ✅（搜索3组约60条）/ Hacker News ✅（首页30条 + 搜索6组）/ 小红书 ✅（游客态发现页30条；搜索登录墙）/ Reddit ❌（RSS 404/429、JSON 403、浏览器「network security」拦截、old.reddit「blocked by network policy」、redlib 镜像 Anubis 验证——五种方式全部失败）/ X ❌（登录墙，仅通过搜索引擎间接获取公开帖链接）。本日最大新信号：<b>DeepSeek Harness（社区昵称「大肥鱼」）在 B站 已形成「官方625万播放 + 二创持续百万级 + 插件内容评论率极高」三重热度</b>，叠加 HN 747分/314评 的国际关注与 GitHub「一切皆插件」生态——这是本月最新的平台级机会，插件/Skill 开发环节内容稀缺。其次：「一人公司/OPC」话题在 B站 快速升温，工具教程 650万播放 vs 财税开办内容 &lt;200 播放，供需错配明显。
 </div>
 
 <h2>机会清单（按优先级从高到低）</h2>
 
 <div class="card">
-  <div class="rank"><span class="num">1</span><span class="name">AI 短剧 / AI 产品视频「代制作 + 实战培训」<span class="tag">B站 + 知乎 + Product Hunt + 抖音 四源验证 · 本月新起量</span></span></div>
+  <div class="rank"><span class="num">1</span><span class="name">DeepSeek Harness「大肥鱼」插件 / Skill 开发与付费模板包<span class="tag">B站 + 知乎 + HN + GitHub 四源验证 · 8月上线、11月爆发的本月新起量</span></span></div>
   <dl>
-    <dt>机会名称</dt><dd>面向中小商家与个人 IP 做 AI 生成短视频/短剧的代制作服务，并沉淀「提示词→成片」实战训练营</dd>
+    <dt>机会名称</dt><dd>面向 DSH（DeepSeek Harness）用户开发垂直场景插件/Skill（自媒体、电商、财税、学习），以免费插件引流、付费插件与模板包变现</dd>
     <dt>需求信号</dt><dd><ul>
-      <li>B站全站排行榜（观察日 2026-11-28，浏览器桥接DOM真实抓取）：【AI全民制作人】话题 <b>3条进全站前20</b>——第14位《当我用AI续写爱情公寓4关谷悠悠婚礼》<b>1161.2万播放 / 10.2万弹幕</b>（Nero_闪灵）、第18位《「第一人称」真实的〈西游记〉有多恐怖？》<b>392.1万</b>、第9位《末日来临，我从吃丧尸开始成神》<b>251.0万 / 2.0万弹幕</b>；第22位《我把Steam复刻搬进了B站游玩Toy》96.5万（B站AI创造公开赛）。B站搜索「AI短剧」：《宝宝盐》AI科普短片 <b>221万播放</b>（AIGC阿飞，11-16）、《与梦重启》AI短片 <b>115万</b>（恰口奥利奥l，11-02）</li>
-      <li>知乎热榜第5位《模特七海发博表示「我的脸已经成 AI 短剧里的赛博恶役」，AI 融脸为什么维权难？》<b>133万热度</b>（公开镜像抓取）——AI 短剧已进入大众争议阶段，是规模化的侧面证据</li>
-      <li>Product Hunt（浏览器真实抓取）：上月榜第1 <b>Spira Maxima</b>「Video model that turns script into viral social media videos」<b>699票 / 67评论</b>；今日榜第1 <b>Wizstar R1</b>「Seedance 2.0-level product videos at a lower cost」<b>258票 / 20评论</b>——AI 视频生成工具连续登顶，说明下游「用工具出片」的服务需求同步膨胀</li>
-      <li>抖音热点视频：@阿盐《一个人耗时2个月45分钟玄幻短剧〈穿越山海经〉合集》<b>1.4万赞</b>——个人独立制作长篇短剧已跑通</li>
+      <li>B站官方号《大家好，这里是 DeepSeek Harness，正式入驻 B 站！》<b>625.0万播放 / 64.8万赞 / 4.6万评论</b>（DeepSeekHarness，11-02）——单一 AI 产品官方视频量级罕见</li>
+      <li>二创持续霸榜：《【带着AI穿越2018】#6 蓝色大肥鱼单刀赴会阿美莉卡》<b>339.6万播放 / 9.0万赞</b>（卜肉熊brx，11-11）、《大肥鱼你真的是串麻了》<b>140.9万 / 12.4万赞 / 5593评</b>（益生菌洗手液，11-26）；今日全站热门榜 3 条大肥鱼二创：<b>199.7万 / 14.6万赞</b>（神樂坂千岁）、<b>190.0万 / 10.3万赞</b>（双叶吸咖喱）、<b>113.8万 / 11.4万赞</b>（东洋雪莲）——角色 IP 已进入大众文化层</li>
+      <li>插件向内容互动率极高：《【全网首发】一个有"自主意识"的DeepSeek插件》<b>92.9万播放 / 2.2万评论</b>（玛露Marrow，10-27）、《【插件推荐】榨干 DeepSeek Harness！！！》<b>84.2万 / 8207评</b>（三颗门牙X，10-16）、《分享自己给大肥鱼做了一系列插件，以及长期养鱼的心得》<b>59.3万 / 8264评</b>（湖上的优尤，10-20）、《Dsh大肥鱼-余额小挂件v0.2.5现已发布！》<b>63.8万 / 4.8万赞</b>（月匠，08-21）——一个"余额挂件"小插件 64万播放，说明插件本身即是流量</li>
+      <li>教程端已成红海：《【全网最全】DSH超详细教程》<b>353.7万 / 17.2万赞</b>（Git源宝，11-01）、《大肥鱼终极教程》<b>139.8万 / 6.2万赞 / 1.5万评</b>（WorkFisher，11-04）；但 11-28 新发《装上这 10 个插件，DeepSeek Harness 直接换了个脑子》仅 <b>174播放 / 45评论</b>（巧技）——评论率 26%，插件推荐/开发内容仍稀缺</li>
+      <li>知乎专栏《12 个超火的 DeepSeek Harness 插件，大肥鱼已经落后 N 个版本了》与阿里云开发者社区《2026 年玩转 DeepSeek Harness 工作台，10 款高频插件推荐》均指出"上月榜单一半会被替换"——生态月级迭代，持续有新位；第三方插件市场已出现（dsh-ai.com/plugins 等）；据搜索摘要约 9000 插件 / 154万 DAU（<b>估算，未验证</b>）</li>
+      <li>HN：《DeepSeek Harness developer preview》<b>747分 / 314评</b>（08-13）、《DeepSeek Harness Desktop for macOS and Windows》<b>417分 / 228评</b>（10-02）；GitHub Discussion #2026《谁不想在 dsh 桌面上养一只可爱的大肥鱼呢》——桌宠即插件，"一切皆插件"架构确认</li>
+      <li>B站《DeepSeek Harness 省 token 终极指南！8 个省钱技巧》<b>10.2万 / 4507赞 / 1430评</b>（林粒粒呀，11-12）、《最新Skills开发教程 Agent skill实战 WorkBuddy+Codex+DSH》<b>15.4万</b>（尚硅谷，10-28）——成本优化与 Skill 开发是两个尚未拥挤的细分入口</li>
     </ul></dd>
-    <dt>目标人群</dt><dd>想做品牌短剧/产品视频但无拍摄团队的中小商家、电商卖家、本地生活门店、想出短视频的个人 IP 与知识博主；想学 AI 出片的剪辑师/设计师</dd>
-    <dt>变现路径</dt><dd>①AI 产品视频/品牌短剧代制作：单条产品视频 500–3000元，短剧单集 2000–10000元（估算）；②「AI 短剧实战营」499–1980元/人（估算）；③平台创作激励与分成；④后期承接「AI 短剧 + 带货」整案</dd>
-    <dt>启动门槛</dt><dd>技能：提示词编写 + 剪辑节奏 + 基础讲故事；资金：AI 视频工具订阅 200–800元/月，＜5000元；时间：1–2周出首条样片，30天内接首单</dd>
-    <dt>竞争情况</dt><dd>B站已有 Nero_闪灵 等千万级头部（多为个人创作者），但「面向商家的代制作服务」侧仍以小工作室为主，个人接单窗口刚打开；工具端（Seedance/Spira/Wizstar）快速降价，利好服务端毛利。⚠️合规：知乎热榜已在讨论 AI 融脸肖像权；续写《爱情公寓》等属同人二创，商用必须使用原创或授权形象与声音</dd>
-    <dt>来源链接</dt><dd>
-      <a href="https://www.bilibili.com/video/BV1atse6EEfx/" target="_blank" rel="noopener">B站：AI续写爱情公寓4（1161.2万播放/10.2万弹幕）</a> ·
-      <a href="https://www.bilibili.com/video/BV1j9ykzGEsK/" target="_blank" rel="noopener">B站：第一人称西游记（392.1万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV16nyXzyEuQ/" target="_blank" rel="noopener">B站：末日来临丧尸成神（251.0万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV1Eqsc6PEdo/" target="_blank" rel="noopener">B站：宝宝盐 AI科普（221万播放，11-16）</a> ·
-      <a href="https://www.zhihu.com/question/2109242936701478494" target="_blank" rel="noopener">知乎：AI短剧融脸维权难（133万热度）</a> ·
-      <a href="https://www.producthunt.com/products/spira-ai" target="_blank" rel="noopener">PH：Spira Maxima（上月榜#1，699票）</a> ·
-      <a href="https://www.producthunt.com/products/wizstar" target="_blank" rel="noopener">PH：Wizstar R1（今日榜#1，258票）</a> ·
-      <a href="https://www.douyin.com/video/7712076643279326474" target="_blank" rel="noopener">抖音：一人2个月玄幻短剧合集（1.4万赞）</a>
-    </dd>
+    <dt>目标人群</dt><dd>DSH 重度用户（个人开发者、学生、AI 自媒体、一人公司玩家）；想在 AI 工具生态里建立技术影响力的开发者</dd>
+    <dt>变现路径</dt><dd>免费插件引流 → 付费插件/Skill <b>29–199元</b>（模板/垂直场景包）；企业定制插件 <b>2000–20000元/个</b>；插件开发小课 <b>99–499元</b>；B站/知乎 流量广告与付费社群。参考量级：单条插件视频 60–90万播放，转化 0.5% 即 3000–4500 潜在用户</dd>
+    <dt>启动门槛</dt><dd>技能：JS/Python 基础 + 阅读 DSH 插件文档；资金：<b>&lt;500元</b>（域名+素材）；时间：<b>7–14天</b>出首个插件，30天出付费包</dd>
+    <dt>竞争情况</dt><dd>教程红海（4条百万级）、插件推荐中竞（5条 50–90万级）；<b>"自己开发插件"内容稀缺</b>。插件数量增长快，需选垂直场景做差异化（如自媒体排版、电商评价分析、财税票据）。合规：插件须原创、不窃取用户数据；「大肥鱼」形象为 DeepSeek IP，二创只做非商业引流，不做付费周边</dd>
+    <dt>来源链接</dt><dd><ul>
+      <li>B站官方入驻：https://www.bilibili.com/video/BV1i24P6rEmt</li>
+      <li>B站二创（11-11）：https://www.bilibili.com/video/BV1GJWy6rEQz · （11-26）：https://www.bilibili.com/video/BV17dy2z4E5f</li>
+      <li>B站插件内容：《自制插件分享》https://www.bilibili.com/video/BV1ednc6jE3j · 《余额小挂件》https://www.bilibili.com/video/BV1Ro866nEVh · 《榨干DSH》https://www.bilibili.com/video/BV19dJQ6sE9F · 《10个插件》https://www.bilibili.com/video/BV1V11MzCE75</li>
+      <li>B站 Skill/省token：https://www.bilibili.com/video/BV14rxM6qEnL · https://www.bilibili.com/video/BV1PUWX69EDC</li>
+      <li>HN：https://news.ycombinator.com/item?id=49285244 · https://news.ycombinator.com/item?id=49929489</li>
+      <li>GitHub Discussion #2026：https://github.com/deepseek-ai/deepseek-harness/discussions/2026</li>
+      <li>知乎专栏（curl 403，需浏览器访问）：https://zhuanlan.zhihu.com/p/2102067864073147818</li>
+      <li>阿里云开发者社区：https://developer.aliyun.com/article/1781205 · 第三方插件索引：https://dsh-ai.com/plugins</li>
+    </ul></dd>
   </dl>
 </div>
 
 <div class="card">
-  <div class="rank"><span class="num">2</span><span class="name">AI 编程智能体（Claude Code / Codex / MCP）「落地培训 + 工作流定制」<span class="tag">B站 + YouTube + HN + PH 四源验证 · 教程泛滥但落地服务稀缺</span></span></div>
+  <div class="rank"><span class="num">2</span><span class="name">「一人公司 / OPC」开办·财税·获客 实战（模板包 + 咨询 + 训练营）<span class="tag">B站 + YouTube + Product Hunt + X 四源验证 · 工具教程红海、开办环节空白</span></span></div>
   <dl>
-    <dt>机会名称</dt><dd>把免费的「安装教程」流量，转化为付费的「企业落地内训 + MCP/Agent 工作流定制开发」</dd>
+    <dt>机会名称</dt><dd>面向"学完 AI 工具想单干"的人群，提供一人公司（OPC）注册、报税、收款、架构与首批客户获取的落地模板与陪跑</dd>
     <dt>需求信号</dt><dd><ul>
-      <li>B站搜索「Claude Code教程」（浏览器DOM真实抓取）：《从零用上GPT6+Codex！保姆级注册/安装/使用/订阅教程》<b>82.7万播放 / 339弹幕 / 1万点赞</b>（柚子站长，10-10）；《ClaudeCode平替:OpenCode详细使用教程》<b>21.6万 / 265</b>（鹏哥C语言，04-13）；《Claude Code新手教程：零代码构建变现》（谢特特365，2天前）；《Claude code搞定综述论文发表》3.4万（科研人群）</li>
-      <li>YouTube 热门榜（真实抓取）：《Codex保姆级教程！零基础从入门到精通》<b>40万观看</b>（360智榜样，5个月前）；《如何长期稳定使用Claude订阅，原理+实操》<b>30万观看</b>（技术爬爬虾，1个月前）</li>
-      <li>Hacker News（Algolia API真实抓取）：《Google Will Make AI Agents Use Its MCP Servers》<b>420分 / 330评</b>（11-26）；《Launch HN: Versine (YC F26) – MCP to send and receive money》<b>111分 / 112评</b>；《Convex skills send the user's app idea to a remote server》<b>208分 / 59评</b>（11-27首页第8）；首页另有 Prospero（原生 AI coding harness）23分、SessionGraph（可视化编码会话）13分——MCP/Agent 是本周 HN 主线</li>
-      <li>Product Hunt：昨日榜第1 <b>Hub</b>「Run 100 Claude Code or Codex sessions like 5」<b>422票 / 167评</b>；今日榜第3 <b>Contral</b>「AI coding agent that checks its work and teaches you」<b>169票 / 31评</b>；QA.tech MCP 216票、TestSprite 4.0（上周#5）386票、Pax by Pydantic 131票——Agent 工具霸榜，基础设施层在快速成熟</li>
-      <li>反向信号：HN《Ask HN: Am I the only one whose AI hype is cooling down a lot?》<b>37分 / 27评</b>（11-24）——市场开始分化，培训必须交付「跑得通的业务流程」而非概念</li>
+      <li>B站《【WorkBuddy】一人公司项目搭建！》<b>8.6万播放 / 1610赞 / 660评论</b>（10-30）；《一人公司全攻略：注册、报税、拿钱、架构一期讲完》<b>6608播放 / 263赞</b>（赞率 4.0%，远高于平台均值，吉豆茄，10-15）；《现在一个人就是一人公司了！！》<b>2.4万 / 598赞</b>（11-14）；《"一人公司"开始倒了？AI时代公司形态的新机与挑战》<b>14.9万 / 549评</b>（郭炜-失败研究所，04-24）；11-28 当日新发《深圳一人公司客户哪来》（0播放，话题仍在扩散期）</li>
+      <li>OPC 财税细分内容几乎无人做：《OPC 一人公司，老板怎么给自己发工资？》《OPC、个体户、个独怎么选？》《OPC老板自己做财务的财税风险》（懂点会计，10-26~10-30）<b>每条仅 150–168播放</b>——需求存在但供给空白</li>
+      <li>工具端流量池已证明人群规模：B站《【WorkBuddy保姆级教程】》<b>650.0万播放 / 17.5万赞 / 1.7万评</b>（01-29）、《【1天学会WorkBuddy】》<b>534.9万 / 30.0万赞</b>（12-20）；小红书发现页《你用WorkBuddy做了什么喜欢的东西？》<b>7303赞</b></li>
+      <li>YouTube《How to Build a 1-Person Business with AI Agents》（Dan Martell）<b>24.9万观看</b>；《How to Build a One Person AI Business (Using Claude Code)》《How to Start an AI Automation Agency》等均在搜索前列</li>
+      <li>Product Hunt 上月榜第5《IrisGo for Solopreneurs》"AI workflow automation: show it once, let it run" <b>479票 / 124评</b>；X（搜索引擎间接，无互动数据）：Y Combinator 公开帖「nearly one in five YC companies has a solo founder」</li>
     </ul></dd>
-    <dt>目标人群</dt><dd>中小软件团队/外包公司的技术负责人、想用 AI 提效的传统企业 IT 部门、科研人员（论文/综述）、想转型 AI 工程师的开发者、SaaS 厂商（需要 MCP 接入）</dd>
-    <dt>变现路径</dt><dd>①个人实战训练营 499–1999元/期（估算）；②企业 AI 编程落地内训 5000–20000元/天（估算）；③MCP Server / Agent 工作流定制开发 5000–30000元/项目（估算）；④付费 Skills/模板包 99–299元</dd>
-    <dt>启动门槛</dt><dd>技能：熟练使用 Claude Code/Codex/MCP 并有可演示案例；资金：工具订阅 ＜2000元；时间：2周做 2–3 个案例，30天内开首期/签首单</dd>
-    <dt>竞争情况</dt><dd>B站免费教程已成红海（80万级播放多条），「教安装」无壁垒；但「企业落地 + 定制开发」服务稀缺，且 HN/PH 显示 MCP 生态正在标准化（Google 推 MCP、YC 投 MCP 支付）——会写 MCP 的开发者现在是卖方市场。⚠️合规：账号与网络获取须走正规渠道，不碰代充/共享账号灰产（YouTube 热门榜多条「节点搭建」视频属违规范畴，本报告不予推荐）</dd>
-    <dt>来源链接</dt><dd>
-      <a href="https://www.bilibili.com/video/BV1nepu6nENE/" target="_blank" rel="noopener">B站：柚子站长 GPT6+Codex 保姆级教程（82.7万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV15XDfBSE2t/" target="_blank" rel="noopener">B站：鹏哥C语言 OpenCode 教程（21.6万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV1PWymzMEqn/" target="_blank" rel="noopener">B站：Claude Code新手教程零代码变现（2天前）</a> ·
-      <a href="https://www.youtube.com/watch?v=boW53RZdeNg" target="_blank" rel="noopener">YouTube：Codex 保姆级教程（40万观看）</a> ·
-      <a href="https://news.ycombinator.com/item?id=50653477" target="_blank" rel="noopener">HN：Google Will Make AI Agents Use Its MCP Servers（420分/330评）</a> ·
-      <a href="https://news.ycombinator.com/item?id=50634426" target="_blank" rel="noopener">HN：Launch HN Versine MCP 支付（111分/112评）</a> ·
-      <a href="https://www.producthunt.com/products/hub-20" target="_blank" rel="noopener">PH：Hub（昨日榜#1，422票）</a> ·
-      <a href="https://www.producthunt.com/products/contral" target="_blank" rel="noopener">PH：Contral（今日榜#3，169票）</a>
-    </dd>
+    <dt>目标人群</dt><dd>看完 WorkBuddy/DSH 教程准备单干的职场人、自由职业者、被"一人公司"概念吸引但卡在注册/税务/获客的第一步人群</dd>
+    <dt>变现路径</dt><dd>开办+财税模板包（注册流程、报税日历、公私分离清单）<b>99–299元</b>；1对1咨询 <b>300–800元/次</b>；21天训练营 <b>999–2999元</b>；与代账公司合作分佣（估算 200–500元/单）</dd>
+    <dt>启动门槛</dt><dd>技能：基础财税知识或找一位代账会计搭档（分成合作）；资金：<b>&lt;1000元</b>；时间：<b>30天</b>可开首期训练营</dd>
+    <dt>竞争情况</dt><dd>"一人公司"概念内容在增多，但注册/报税/收款/获客落地内容稀缺（财税类播放 &lt;200）；大量"OPC 教程"仍在讲工具而非经营。合规：咨询不涉无资质代理记账，税务申报交持证机构</dd>
+    <dt>来源链接</dt><dd><ul>
+      <li>B站：https://www.bilibili.com/video/BV1HJxv6qEmP · https://www.bilibili.com/video/BV1LEJy6qE5h · https://www.bilibili.com/video/BV13Ls56dEiZ · https://www.bilibili.com/video/BV1LCojB7EtB</li>
+      <li>B站 OPC 财税（供给空白佐证）：https://www.bilibili.com/video/BV1U7sd6vE6c · https://www.bilibili.com/video/BV1u7xT6NEH8</li>
+      <li>B站 WorkBuddy 流量池：https://www.bilibili.com/video/BV1rv4y167uC</li>
+      <li>YouTube：https://www.youtube.com/watch?v=YD8uRumP8cM</li>
+      <li>Product Hunt：https://www.producthunt.com/products/irisgo-public-beta</li>
+      <li>X：https://x.com/ycombinator/status/2100653734326092236</li>
+      <li>小红书发现页（笔记直链无 xsec_token 不可直开，以发现页佐证）：https://www.xiaohongshu.com/explore</li>
+    </ul></dd>
   </dl>
 </div>
 
 <div class="card">
-  <div class="rank"><span class="num">3</span><span class="name">口播视频「AI 精剪 + 去AI味」代剪服务与自媒体 AI 工作流教学<span class="tag">B站 + PH + 抖音 三源验证 · 创作者工具需求外溢</span></span></div>
+  <div class="rank"><span class="num">3</span><span class="name">Gmail「Send as」2027年1月停服 → 自定义域名邮箱迁移服务（出海向）<span class="tag">HN + Reddit + IndieHackers + Proton 多源验证 · 截止日驱动、窗口约2个月</span></span></div>
   <dl>
-    <dt>机会名称</dt><dd>用 AI 工具链（剪映Agent/豆包/去静音工具）做口播代剪，并把工作流打包成「自媒体 AI 工作流」教学</dd>
+    <dt>机会名称</dt><dd>为使用 Cloudflare Email Routing 免费转发 + Gmail「Send as」发信的出海 solo founder / 独立站卖家，提供域名邮箱迁移方案与代操作</dd>
     <dt>需求信号</dt><dd><ul>
-      <li>B站搜索「口播剪辑AI」（真实抓取）：《3分钟，教会你彻底去除视频"AI味"》<b>1.6万播放 / 27弹幕</b>（跟着阿亮学AI，09-12）；《口播后期交给AI，真的全自动？》（白既白_，2天前）；《剪映 Agent 自动剪辑效果不错啊》3743（09-18）；《豆包工作指挥剪映自动剪Vlog！丢素材发指令，字幕配音全出草稿》<b>1.4万 / 55</b>（AI后端Marion，09-16）；《Grok Bot 帮你剪视频：从原片到字幕、动效》365（11-10）——「一句话出草稿」正被创作者密集实测</li>
-      <li>Product Hunt：今日榜 Remove Silence「Cut the silence from audio in your browser, free」<b>102票</b>、Onset「AI reviews, titles and thumbnails for YouTube creators」<b>89票</b>；上周榜第2 Creatify Max「Your ad teammate, from strategy to creation to launch」<b>438票 / 141评</b>——面向创作者的「小而美」工具持续有票</li>
-      <li>抖音热点视频：《2026抖音推流新开关玩法》（账号后台设置教程）<b>11.9万赞</b>（11-08）；@小峰学剪辑《560张照片…剪映模板》<b>17.5万赞</b>（11-04）——创作者对「流量开关 + 模板」类干货付费意愿明确</li>
+      <li>HN 首页第8位《Gmail "Send as" ends January 2027》<b>220分 / 157评论</b>（11-28）；同日 HN 首页《Gmail "Send as" ends January 2027: a fix for Cloudflare Email Routing》指南（emailfa.st，11-27）："从 2027年1月起，Gmail 停止以非 Google 托管地址发送"，同时取消 Gmailify 与 POP 拉取</li>
+      <li>Proton 官方博客《Google ends Gmail "Send as" support for third-party accounts》（09-13）；IndieHackers 讨论《Gmail Send Mail As, POP and Gmailify Are Changing: What It Means for Your Custom Domain Email》；r/GMail《"Send as" feature to be discontinued》；atriomail / captaindns / shipmail 等多篇迁移分析——厂商已开始抢迁移流量，说明付费意愿明确</li>
+      <li>该组合（Cloudflare 免费 + Gmail）是出海独立开发者最常用的零成本域名邮箱方案，HN 评论集中在"多域名、批量迁移"痛点</li>
     </ul></dd>
-    <dt>目标人群</dt><dd>知识博主、口播带货主播、本地生活商家、企业新媒体岗（1人管多号）、想接剪辑副业的剪辑师</dd>
-    <dt>变现路径</dt><dd>①口播代剪 30–100元/条、月套餐 1000–3000元（估算）；②「AI 自媒体工作流」小班教学 299–999元/人（估算）；③剪映模板/AI 工具推广分成</dd>
-    <dt>启动门槛</dt><dd>技能：剪辑基础 + 剪映/豆包等工具；资金：＜500元；时间：1周出样片，14天内接单</dd>
-    <dt>竞争情况</dt><dd>代剪本身是红海，单价被压得低；新起量点在「AI 工作流搭建 + 垂直行业模板」（电商/知识博主/本地生活），B站已有 5万级招生视频试水，需用行业案例做差异化。⚠️代剪需注意原素材版权归属与客户隐私</dd>
-    <dt>来源链接</dt><dd>
-      <a href="https://www.bilibili.com/video/BV19WYQ6WESy/" target="_blank" rel="noopener">B站：3分钟去除视频AI味（1.6万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV1m6eA6GEQe/" target="_blank" rel="noopener">B站：豆包指挥剪映自动剪Vlog（1.4万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV1c417zmEKt/" target="_blank" rel="noopener">B站：口播后期交给AI真的全自动？（2天前）</a> ·
-      <a href="https://www.producthunt.com/products/remove-silence" target="_blank" rel="noopener">PH：Remove Silence（102票）</a> ·
-      <a href="https://www.producthunt.com/products/onset" target="_blank" rel="noopener">PH：Onset YouTube创作者AI（89票）</a> ·
-      <a href="https://www.producthunt.com/products/creatify" target="_blank" rel="noopener">PH：Creatify Max（上周榜#2，438票）</a> ·
-      <a href="https://www.douyin.com/video/7705627542137611968" target="_blank" rel="noopener">抖音：2026推流新开关玩法（11.9万赞）</a> ·
-      <a href="https://www.douyin.com/video/7704169730983426432" target="_blank" rel="noopener">抖音：560张照片剪映模板（17.5万赞）</a>
-    </dd>
+    <dt>目标人群</dt><dd>出海 solo founder、独立站卖家、远程小团队（持有 1–20 个域名、用 Gmail 收发域名邮件）</dd>
+    <dt>变现路径</dt><dd>迁移方案咨询 + DNS 代操作 <b>299–999元/域名</b>；图文/视频课 <b>99元</b>；邮箱主机（Zoho / Migadu / Cloudflare Email Sending）与 Workspace 分销佣金</dd>
+    <dt>启动门槛</dt><dd>技能：DNS / SMTP 基础；资金：<b>0元</b>；时间：<b>1–2周</b>可接首单</dd>
+    <dt>竞争情况</dt><dd>英文侧已有厂商指南与工具（emailfa.st、sendmailas.com），中文供给近乎空白；窗口到 2027-01，属确定性时效需求。合规：只做技术迁移，不代持客户邮箱凭据</dd>
+    <dt>来源链接</dt><dd><ul>
+      <li>HN：https://news.ycombinator.com/item?id=50681509</li>
+      <li>emailfa.st 指南：https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</li>
+      <li>Proton：https://proton.me/blog/gmail-ends-send-as-third-party</li>
+      <li>IndieHackers：https://www.indiehackers.com/post/gmail-send-mail-as-pop-and-gmailify-are-changing-what-it-means-for-your-custom-domain-email-7t3ZOQnnoRtbXvpOCfuD</li>
+      <li>r/GMail（Reddit 本身被拦截，链接来自搜索引擎公开结果）：https://www.reddit.com/r/GMail/comments/1vf0cfc/send_as_feature_to_be_discontinued</li>
+    </ul></dd>
   </dl>
 </div>
 
 <div class="card">
-  <div class="rank"><span class="num">4</span><span class="name">家庭隔音改造（楼板噪音）本地服务 + 声学科普内容<span class="tag">知乎 + B站 双源验证 · 低竞争本地服务</span></span></div>
+  <div class="rank"><span class="num">4</span><span class="name">AI Agent 插件 / 模型「安全体检」与权限治理（DSH 插件审核、企业 AI 工具安全）<span class="tag">HN + Product Hunt + B站 + 知乎 四源验证 · 生态爆发后的安全缺口</span></span></div>
   <dl>
-    <dt>机会名称</dt><dd>针对「楼上脚步声/楼板薄」痛点做隔音方案咨询、上门勘测与施工，用科普内容做本地获客</dd>
+    <dt>机会名称</dt><dd>为配了 AI 编程/办公 Agent 的中小企业与重度个人用户做插件安全审查、权限白名单与模型来源核验</dd>
     <dt>需求信号</dt><dd><ul>
-      <li>知乎热榜第43位《商品房楼板国标普遍仅 10-12cm，为什么不统一再加厚 15cm？加厚楼板能否彻底解决楼层噪音困扰？》<b>57万热度</b>（公开镜像抓取，观察日 2026-11-28）</li>
-      <li>B站搜索「楼板隔音」（真实抓取）：《楼上太吵？楼板隔声怎么做！B站最全声学装修系列》<b>11.8万 / 263弹幕</b>（本音研究室）；《烦躁！楼上太吵怎么办？三分钟学会全屋隔音全套方案》<b>67.8万 / 314</b>（装修导航研究员）；《为什么现在的房子越贵隔音越差？怎么买到隔音好的房子？》<b>6.5万 / 231</b>（光哥说房，05-22）；《老房子不隔音，楼下说啥都知道，狠砸5000元做5毫米隔音》1.1万（三木老陈）；《窗户隔音DIY 省钱大效果 隔音条》16.9万——需求常年稳定，但前排内容多为 2023–2025 旧视频</li>
+      <li>HN《GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims》<b>249分 / 81评</b>（11-28）——模型供应链攻击已成规模</li>
+      <li>HN《Silently degrading the model's capabilities is sabotage》（Tim Sweeney）<b>566分 / 221评</b>（11-28）；《Does Task Framing Change How Claude Code Works?》<b>887分 / 335评</b>——用户对工具链透明度的焦虑达到首页级别</li>
+      <li>Product Hunt 今日榜第3《GrayPass》"Verify who's in control before agents make sensitive actions" <b>174票 / 12评</b>；昨日榜《Stacktrace》"Real-time steering and guardrails for AI agents"；上周榜《S.Space》"Your team and everyone's AI agents, in one workspace"——Agent 权限治理赛道刚起</li>
+      <li>B站 DSH 插件生态爆发（见机会1）：个人开发者一个插件即可触达 60–90万播放量级的用户，第三方插件市场无统一审核；《分享自己给大肥鱼做了一系列插件》<b>59.3万 / 8264评</b>说明"装插件"已是日常动作</li>
+      <li>知乎热榜第3《曝一大厂裁员谈判时用信号干扰器防员工录音…如何维权？》<b>205万热度</b>——个人数字权益/安全焦虑外溢到大众层</li>
     </ul></dd>
-    <dt>目标人群</dt><dd>被楼上噪音困扰的城市业主（精装房/小高层）、家里有婴幼儿/老人的家庭、做家庭影院/录音角的爱好者、小装修队（可合作）</dd>
-    <dt>变现路径</dt><dd>①隔音方案咨询 + 上门勘测 199–499元/次（估算）；②隔音吊顶/浮筑地面/墙体改造施工 3000–15000元/间（估算，毛利 30–40%）；③隔音毡/减震器/隔音条带货佣金 10–20%</dd>
-    <dt>启动门槛</dt><dd>技能：声学基础 + 装修施工（可与本地师傅分工）；资金：工具 + 样品 ＜3000元；时间：2周学方案做样板，30天内首单</dd>
-    <dt>竞争情况</dt><dd>专业声学装修公司少且报价高，普通装修队不懂声学；内容侧 B站前排是旧视频，知乎需求在榜而实操供给不足——本地化强、竞争半径小。⚠️涉及施工需合规承接，避免破坏承重结构</dd>
-    <dt>来源链接</dt><dd>
-      <a href="https://www.zhihu.com/question/2066353729507422598" target="_blank" rel="noopener">知乎：楼板国标10-12cm与楼层噪音（57万热度）</a> ·
-      <a href="https://www.bilibili.com/video/BV1MD421u7ie/" target="_blank" rel="noopener">B站：楼板隔声怎么做（11.8万/263弹幕）</a> ·
-      <a href="https://www.bilibili.com/video/BV1ZdyUB5Eii/" target="_blank" rel="noopener">B站：全屋隔音全套方案（67.8万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV1oaGt6MEM3/" target="_blank" rel="noopener">B站：为什么房子越贵隔音越差（6.5万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV1rX4y1272a/" target="_blank" rel="noopener">B站：狠砸5000元做5毫米隔音</a>
-    </dd>
+    <dt>目标人群</dt><dd>给员工配了 DSH/Claude Code/WorkBuddy 的中小企业；安装大量第三方插件的个人重度用户；有合规需求的出海团队</dd>
+    <dt>变现路径</dt><dd>企业 AI 工具安全体检（插件清单审查、权限收紧、模型来源核验）<b>2000–10000元/次</b>；插件白名单/审核订阅 <b>299–999元/月</b>；安全科普内容广告与合作</dd>
+    <dt>启动门槛</dt><dd>技能：安全/开发基础（能读插件源码、理解权限模型）；资金：<b>0元</b>；时间：<b>14–30天</b>出首份体检报告模板</dd>
+    <dt>竞争情况</dt><dd>国内近乎空白；海外 GrayPass / Stacktrace 刚起步（票数 &lt;200）。先发者可用"DSH 插件安全榜"内容占位。合规：只做审查与建议，不散布他人插件漏洞细节</dd>
+    <dt>来源链接</dt><dd><ul>
+      <li>HN：https://news.ycombinator.com/item?id=50676752 · https://news.ycombinator.com/item?id=50678901 · https://news.ycombinator.com/item?id=50676390</li>
+      <li>原文：https://malspark.com/blog/malicious-gguf-models-hugging-face/</li>
+      <li>Product Hunt：https://www.producthunt.com/products/graypass · https://www.producthunt.com/products/stacktrace</li>
+      <li>B站（插件生态规模佐证）：https://www.bilibili.com/video/BV1ednc6jE3j</li>
+      <li>知乎：https://www.zhihu.com/question/2109732540470620377</li>
+    </ul></dd>
   </dl>
 </div>
 
 <div class="card">
-  <div class="rank"><span class="num">5</span><span class="name">家电维修/空调移机「避坑」内容 + 透明报价本地服务<span class="tag">知乎 + B站 双源验证 · 信任痛点</span></span></div>
+  <div class="rank"><span class="num">5</span><span class="name">电视「开机广告」永久关闭 代远程 + 新规科普（低客单快单）<span class="tag">知乎 + B站 双源验证 · 11-27 新规触发</span></span></div>
   <dl>
-    <dt>机会名称</dt><dd>用「施工录像 + 明码标价 + 验收清单」做差异化，承接空调移机/清洗/维修，内容侧做避坑科普</dd>
+    <dt>机会名称</dt><dd>借 11-27 广电新规热点，做智能电视开机广告永久关闭的远程代操作与短教程，积累账号后延伸电视盒子/桌面软件联盟分成</dd>
     <dt>需求信号</dt><dd><ul>
-      <li>知乎热榜第31位《市民花 750 元为空调移机，5 年后拆机才发现铜管被换成铝管，铜管和铝管有啥不同？还能维权吗？》<b>58万热度</b></li>
-      <li>B站搜索「空调移机坑」（真实抓取）：《空调移机如何不被坑？150块实现移机攻略！》<b>184.1万 / 231弹幕</b>（哏工侃智能）；《3分设备，7分安装，这些空调师傅不敢说的话，一定要记住》<b>272.1万 / 385</b>；《两千以下的空调就不建议移机了》5.7万 / 37（大叔李子木，2025-06）；《空调移机窍门多，一个不注意就要多花一千块，全是套路》4686 / 9；《移动了下空调外机整出大问题，铜管破损》1万 / 22（2025-02）——「怕被坑」是持续多年的高频焦虑</li>
+      <li>知乎热榜第4《广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？》<b>152万热度 / 37回答</b>（11-29 观察）</li>
+      <li>B站《11月27日起电视禁播开机广告 网友疑惑自家电视咋还有？记者求真：新规针对有线电视和IPTV 智能电视开机广告找客服可关闭》<b>3.5万播放 / 834赞</b>（红星视频，11-28）；《多个互联网电视品牌回应开机仍有广告…可以协助用户关闭》<b>1.7万 / 293赞</b>（大象新闻，11-28）——新闻本身即验证"用户不知道怎么关"</li>
+      <li>B站《【第6期】电视广告全关掉！小米、TCL、海信、创维近500款智能电视有清单》<b>5919播放 / 213赞</b>（11-07）；《今起禁播开机广告？你家电视大概率还在播！扒完老底附永久关闭法》仅 <b>136播放</b>（11-27）——新规后"永久关闭"实操内容空缺</li>
+      <li>长期痛点：2023 央视新闻实测《关闭智能电视开机广告有多难？》<b>35.8万 / 3.0万赞 / 3281评</b>、央视网《实测关闭用了3天》<b>44.7万 / 3449评</b>——评论区长期是"求方法"</li>
     </ul></dd>
-    <dt>目标人群</dt><dd>租房搬迁/换房的年轻家庭、二手房业主、出租房房东、老旧小区住户；可对接的持证维修师傅</dd>
-    <dt>变现路径</dt><dd>①透明报价移机 150–300元/台、清洗 100–150元/台、加氟/维修按件（估算）；②内容引流后向本地师傅派单抽佣 15–20%；③清洗剂/工具带货</dd>
-    <dt>启动门槛</dt><dd>技能：家电维修基础（或与持证师傅合作）+ 手机拍摄；资金：工具 ＜2000元；时间：1周开拍，14天内上线服务</dd>
-    <dt>竞争情况</dt><dd>维修师傅极多，但信任缺失是核心痛点（知乎/B站双向验证）；「透明报价 + 施工录像 + 验收」在本地几乎无人系统化做。⚠️高处作业与制冷剂操作需合规，建议购买意外险</dd>
-    <dt>来源链接</dt><dd>
-      <a href="https://www.zhihu.com/question/2108865051851317704" target="_blank" rel="noopener">知乎：750元移机铜管被换铝管（58万热度）</a> ·
-      <a href="https://www.bilibili.com/video/BV19X4y1v7RN/" target="_blank" rel="noopener">B站：空调移机如何不被坑（184.1万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV1KX4y1p7FM/" target="_blank" rel="noopener">B站：3分设备7分安装（272.1万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV1BhNCzUEQN/" target="_blank" rel="noopener">B站：两千以下空调不建议移机（5.7万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV1zv411q7rM/" target="_blank" rel="noopener">B站：移机套路多花一千块</a>
-    </dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="rank"><span class="num">6</span><span class="name">「无微塑料」厨房清洁替代品科普带货<span class="tag">知乎 + B站 双源验证 · 5日内新热点，中文带货位空缺</span></span></div>
-  <dl>
-    <dt>机会名称</dt><dd>借「纳米海绵释放微塑料」事件，以科学解读切入竹纤维/丝瓜络/可降解清洁用品带货</dd>
-    <dt>需求信号</dt><dd><ul>
-      <li>知乎热榜第17位《网传「纳米海绵不宜用来洗碗，每磨损一克释放 650 万个微塑料」，是这样吗？用它洗碗安全吗？》<b>78万热度</b></li>
-      <li>B站搜索（11-23 至 11-25 集中爆发，真实抓取）：川观新闻《有宝妈用它来给宝宝洗奶瓶，深圳卫健委提醒》<b>30.4万 / 79弹幕</b>（11-23）；广东民声热线《紧急提醒：别用纳米海绵洗碗了》1.9万 / 10（11-23）；中国新闻网《还能用纳米海绵洗碗吗？》5358（11-24）；闪电新闻《院士：按通常的洗碗流程 微塑料通常会随水排走》6226（3天前）——已出现专业反转声音，用户需要「到底该用什么」的答案</li>
+    <dt>目标人群</dt><dd>家有小米/海信/TCL/创维智能电视的家庭；替父母远程操作的年轻人</dd>
+    <dt>变现路径</dt><dd>闲鱼/淘宝 代远程 <b>15–49元/台</b>；图文/视频教程 <b>9.9元</b>；账号起来后电视盒子、当贝市场等联盟分成（估算）</dd>
+    <dt>启动门槛</dt><dd>技能：ADB 调试基础（B站已有免费教程可学）；资金：<b>0元</b>；时间：<b>3–7天</b>可开始接单</dd>
+    <dt>竞争情况</dt><dd>2023 年老教程多（当贝市场等厂商号已占位），但新规后 48 小时内新鲜实操内容空缺；客单低、靠量与时效。合规：仅做官方允许的关闭途径（客服/设置/ADB），不刷第三方固件、不拆机</dd>
+    <dt>来源链接</dt><dd><ul>
+      <li>知乎：https://www.zhihu.com/question/2110093786025911195</li>
+      <li>B站新闻：https://www.bilibili.com/video/BV1v91Nz6EWy · https://www.bilibili.com/video/BV1Da1uz3EsU</li>
+      <li>B站教程：https://www.bilibili.com/video/BV1b64j6PECB · https://www.bilibili.com/video/BV1ej1tzNEYk</li>
+      <li>B站 2023 央视实测（痛点长存佐证）：https://www.bilibili.com/video/BV1Wu411A7ev · https://www.bilibili.com/video/BV1hh4y1Y7Tr</li>
     </ul></dd>
-    <dt>目标人群</dt><dd>有婴幼儿/孕妇的家庭、健康敏感人群、关注厨房减塑的都市女性（小红书/抖音主力人群）、母婴博主</dd>
-    <dt>变现路径</dt><dd>①竹纤维洗碗布/天然丝瓜络/不锈钢清洁球/可降解海绵组合带货，客单价 19–49元/套，佣金 20–40%（估算）；②科普内容创作激励；③母婴/家居品牌合作</dd>
-    <dt>启动门槛</dt><dd>技能：内容表达 + 基础科普检索；资金：＜500元（联盟带货无库存）；时间：3–7天出首条，14天测品</dd>
-    <dt>竞争情况</dt><dd>低——事件仅 5 天，中文侧尚无头部带货账号占位；但热点窗口约 2–4 周，应同步布局长期「厨房减塑」定位以承接长尾。⚠️不可夸大恐慌、不诋毁具体品牌，遵循广告法与平台科普规范；「院士称随水排走」的反转信息也应如实呈现</dd>
-    <dt>来源链接</dt><dd>
-      <a href="https://www.zhihu.com/question/2108211840027313575" target="_blank" rel="noopener">知乎：纳米海绵650万微塑料（78万热度）</a> ·
-      <a href="https://www.bilibili.com/video/BV1anyHz5EMk/" target="_blank" rel="noopener">B站：川观新闻 深圳卫健委提醒（30.4万播放，11-23）</a> ·
-      <a href="https://www.bilibili.com/video/BV17AyQzMERg/" target="_blank" rel="noopener">B站：广东民声热线 紧急提醒（11-23）</a> ·
-      <a href="https://www.bilibili.com/video/BV1q11cz8Epd/" target="_blank" rel="noopener">B站：中国新闻网 还能用吗（11-24）</a> ·
-      <a href="https://www.bilibili.com/video/BV1RV1AzFEt4/" target="_blank" rel="noopener">B站：闪电新闻 院士回应（3天前）</a>
-    </dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="rank"><span class="num">7</span><span class="name">年终总结 / 汇报 PPT「行业垂直模板 + AI 代写」（季节性快单）<span class="tag">知乎 + B站 双源验证 · 窗口 11月–1月</span></span></div>
-  <dl>
-    <dt>机会名称</dt><dd>面向职场人的年终总结/述职 PPT 模板与 AI 代写服务，用「行业垂直模板 + 一键生成」做差异化</dd>
-    <dt>需求信号</dt><dd><ul>
-      <li>知乎热榜第29位《年终总结怎么写比较亮眼？》<b>58万热度</b>——年终季刚需问题重回热榜</li>
-      <li>B站搜索「年终总结模板」（真实抓取）：《2026年马年工作汇报总结！精选年终总结马年模板》（古妹副业，<b>22小时前</b>发布）；《柔粉极简渐变风项目复盘年终总结PPT模板》（演示研究所Slidela，2天前）——卖家已开始抢窗口；《2024年终总结视频混剪模板》<b>11.2万 / 18</b>（去年同期，2024-01）——去年同类内容有 10万级验证</li>
-    </ul></dd>
-    <dt>目标人群</dt><dd>需要写年终总结/述职报告的职场人（尤其程序员、销售、教师、体制内）、需要做年度汇报的中小企业与团队负责人</dd>
-    <dt>变现路径</dt><dd>①模板包 9.9–29.9元/套；②AI 代写/代做 99–299元/份（估算）；③「年终汇报 AI 课」49–129元；④企业年度汇报定制 1000–3000元/份（估算）</dd>
-    <dt>启动门槛</dt><dd>技能：PPT/公文写作 + AI 工具；资金：＜200元；时间：3–5天出模板，7天内开卖</dd>
-    <dt>竞争情况</dt><dd>每年同期大量卖家、价格战激烈，泛模板难卖；机会在「垂直行业 + AI 一键生成 + 代写服务」组合。⚠️季节性极强，1月后需求归零，定位为「快钱测试」而非长期项目；代写需保护客户隐私</dd>
-    <dt>来源链接</dt><dd>
-      <a href="https://www.zhihu.com/question/8081761411" target="_blank" rel="noopener">知乎：年终总结怎么写比较亮眼（58万热度）</a> ·
-      <a href="https://www.bilibili.com/video/BV18v1pz2E7X/" target="_blank" rel="noopener">B站：2026马年年终总结模板（22小时前发布）</a> ·
-      <a href="https://www.bilibili.com/video/BV18eyUzJEhV/" target="_blank" rel="noopener">B站：项目复盘年终总结PPT模板（2天前）</a> ·
-      <a href="https://www.bilibili.com/video/BV1m6znYCEjE/" target="_blank" rel="noopener">B站：2024年终总结混剪模板（11.2万播放）</a>
-    </dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="rank"><span class="num">8</span><span class="name">「拿破仑夹克」单品爆款穿搭账号（仅单品窗口，不建议泛穿搭）<span class="tag">抖音 + YouTube + B站 + 小红书 四源验证 · 赛道泛滥，按去重规则降级</span></span></div>
-  <dl>
-    <dt>机会名称</dt><dd>不做泛穿搭号，只围绕 9–10 月起量、本周仍在抖音热榜的「拿破仑夹克」做单品矩阵图文/短视频与带货</dd>
-    <dt>需求信号</dt><dd><ul>
-      <li>抖音热榜（热度值真实抓取）：第4位 淡人穿出时髦感的冬季穿搭 <b>1107.3万</b>；第7位 拿破仑夹克轻松拿捏秋冬混搭风 <b>926.7万</b>；第26位 秋冬通勤气质穿搭教程 <b>779.3万</b>；第41位 冬日冷感忧郁穿搭 <b>772.8万</b>；第50位 雪地靴和皮靴谁更权威 <b>769.4万</b>——50条中 5条穿搭</li>
-      <li>YouTube 热门榜：《美美的筱筱展示一款设计的很有特的冲锋衣》<b>222万观看</b>（Proudfox优优来啦，4周前）</li>
-      <li>B站搜索「拿破仑夹克」：《一篇看懂2026秋冬5大造型趋势&搭配方式！拿破仑夹克…》<b>12.4万 / 195</b>（SENSTREET_，09-28）；《这个秋天注定被拿破仑征走当麻辣女兵去了》<b>25.6万 / 656</b>（有用的人类美玉，09-06）；《爆火的拿破仑外套大开箱》1668（10-25）</li>
-      <li>小红书发现页（游客态抓取）：《穿搭博主秋冬搭配为啥都穿半裙》——秋冬穿搭内容在推荐流中占位</li>
-    </ul></dd>
-    <dt>目标人群</dt><dd>25–35岁都市女性通勤穿搭人群、追随「军装风/拿破仑」趋势的时尚敏感用户</dd>
-    <dt>变现路径</dt><dd>①精选联盟/淘宝联盟服饰带货佣金 10–30%（估算）；②品牌合作 500–3000元/条（估算）；③搭配咨询</dd>
-    <dt>启动门槛</dt><dd>技能：穿搭审美 + 出镜/图文；资金：样衣 1000–3000元；时间：1周起号，30天见数据</dd>
-    <dt>竞争情况</dt><dd>⚠️ 穿搭赛道严重泛滥，本报告按去重规则将其降级；仅「拿破仑夹克」单品处于趋势中段（B站 9月起量、抖音本周 926万热度在榜），可做 4–8 周短窗口单品矩阵，不建议作为长期主业</dd>
-    <dt>来源链接</dt><dd>
-      <a href="https://www.bilibili.com/video/BV1M9ah6JEAG/" target="_blank" rel="noopener">B站：2026秋冬5大造型趋势 拿破仑夹克（12.4万播放）</a> ·
-      <a href="https://www.bilibili.com/video/BV1jhbH6YEyD/" target="_blank" rel="noopener">B站：这个秋天注定被拿破仑征走（25.6万/656弹幕）</a> ·
-      <a href="https://www.youtube.com/watch?v=jCtCCX4Lks0" target="_blank" rel="noopener">YouTube：筱筱展示冲锋衣（222万观看）</a> ·
-      <a href="https://www.xiaohongshu.com/explore/6aded3d10000000015012067?xsec_token=ABDEVXrX-CTCyZbSdaMR7YfCg58z7-jOjbt6H5W-gL23U=&xsec_source=" target="_blank" rel="noopener">小红书：穿搭博主秋冬搭配为啥都穿半裙</a>
-    </dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="rank"><span class="num">9</span><span class="name">游戏 PC 远程调优 / 装机配置咨询<span class="tag">B站 + 知乎 双源验证 · 小众低竞争、低客单</span></span></div>
-  <dl>
-    <dt>机会名称</dt><dd>面向「高配却卡顿」玩家的远程装机/调优/排障与配置单定制服务</dd>
-    <dt>需求信号</dt><dd><ul>
-      <li>B站全站排行榜第36位《旗舰配置卡成狗 9800X3D:又怪我？》<b>100.9万播放 / 5980弹幕</b>（观察日真实抓取）——「花了钱也不流畅」是硬件热议痛点</li>
-      <li>知乎热榜第26位《Intel 在 CPU 上似乎对 AMD 实现了性能和市占率上的再次压制？》<b>58万热度</b>；第20位《国产显卡过几年是不是也要起来了？》<b>64万热度</b>——硬件选型讨论高热，普通用户选型焦虑明显</li>
-    </ul></dd>
-    <dt>目标人群</dt><dd>刚装新机或想升级的游戏玩家、第一次装机的学生/职场新人、小型网吧/电竞工作室</dd>
-    <dt>变现路径</dt><dd>①远程装机/调优/排障 50–150元/次（估算）；②配置单定制 29–99元/份；③硬件带货佣金</dd>
-    <dt>启动门槛</dt><dd>技能：硬件/系统调优；资金：＜500元（远程工具 + 测试机）；时间：3天开服务</dd>
-    <dt>竞争情况</dt><dd>门槛低、客单价低，适合作为开发者/硬件爱好者的副业补充，天花板有限；差异化靠「先诊断后报价 + 调优前后帧数对比」</dd>
-    <dt>来源链接</dt><dd>
-      <a href="https://www.bilibili.com/video/BV1TFyzzQErm/" target="_blank" rel="noopener">B站：旗舰配置卡成狗 9800X3D（100.9万播放）</a> ·
-      <a href="https://www.zhihu.com/question/2108543675601101551" target="_blank" rel="noopener">知乎：Intel 对 AMD 再次压制（58万热度）</a> ·
-      <a href="https://www.zhihu.com/question/2107059907736486674" target="_blank" rel="noopener">知乎：国产显卡过几年要起来了？（64万热度）</a>
-    </dd>
   </dl>
 </div>
 
 <div class="carry">
-  <b>延续观察（对照 11-27 日报 Top 3）：</b>①「账号安全体检」——HN 首页第2位《Credit card skimming scripts using WebRTC found on popular shopping sites》<b>394分 / 200评</b>（Black Friday 购物季安全议题仍在，<a href="https://news.ycombinator.com/item?id=50668145" target="_blank" rel="noopener">来源</a>）；②「GEO/AEO 出海服务」——PH 上月榜 ReSO AI「Get discovered & recommended when customers ask AI」<b>509票</b>、上周榜 RankSpot <b>472票</b> 仍在榜（<a href="https://www.producthunt.com/products/reso" target="_blank" rel="noopener">ReSO AI</a> · <a href="https://www.producthunt.com/products/rankspot" target="_blank" rel="noopener">RankSpot</a>），需求持续但已非新起量；③「评论区摄影点评」——极客湾手机影像横评仍在 B站排行榜第20（<b>100.3万播放</b>）与知乎热榜第39（57万热度），热度延续。本日未发现需要重新立项的增量信号，故不重复立项。
-</div>
-
-<h2>Top 3 推荐及理由</h2>
-<div class="card">
-  <ol class="top3">
-    <li><b>AI 短剧 / AI 产品视频代制作与培训（机会1）</b>——本日唯一「四源共振」的新起量机会：B站 3条千万/百万级 AI 制作视频进全站前20 + 知乎「AI短剧融脸维权」133万热度（争议即规模）+ PH AI视频产品连续登顶上月榜（699票）与今日榜（258票）+ 抖音个人长篇短剧跑通。工具端正在降价（Wizstar 主打「更低成本」），利好服务端毛利。1–2人、＜5000元、30天内可接首单；内容（实战营）与服务（代制作）双变现。合规红线：只用原创/授权形象与声音。</li>
-    <li><b>AI 编程智能体落地培训 + MCP/工作流定制（机会2）</b>——对开发者门槛最低、客单价最高：B站 82.7万播放的 Codex 教程证明流量池巨大，但「教安装」无壁垒、变现弱；HN 本周 MCP 是绝对主线（Google MCP 420分、YC 投 MCP 支付），PH Agent 工具霸榜（Hub 422票），说明企业侧「落地 + 定制」需求刚被点燃。把免费教程流量导向 499–1999元训练营与 5000–30000元定制项目，＜2000元启动、30天内开首期。合规红线：账号获取走正规渠道。</li>
-    <li><b>口播 AI 精剪 + 自媒体 AI 工作流教学（机会3）</b>——启动最快、最适合非技术背景：＜500元、1周出样片、14天接单。B站「去AI味」「豆包指挥剪映」等实测内容密集出现 + PH 创作者小工具（Remove Silence/Onset/Creatify Max）持续有票 + 抖音「推流开关」11.9万赞证明创作者对效率干货付费意愿强。单价不高（代剪 30–100元/条），但可向上过渡到「AI 自媒体工作流」小班（299–999元/人）。建议选一个垂直行业（电商/知识博主）切入做案例。</li>
+  <b>延续观察（对照 11-28 日报，不重复立项）：</b>
+  <ol>
+    <li><b>AI 短剧 / AI 产品视频</b>（11-28 机会1）：B站【AI全民制作人】《神人短剧三部曲导演剪辑版》<b>126.8万播放 / 4.8万赞 / 2011评</b>（闲夜空茫，11-27）仍在全站榜；《vibe知识大赏：人体战争01——甲流保卫战》AI 科普动画 <b>153.1万 / 10.8万赞 / 3592评</b>（小显的人体探险，11-27）——科普垂直出现新案例；PH 昨日榜第1 Wizstar R1 <b>286票</b>（昨日 258，持续涨）；知乎「AI融脸维权」降至第27位 <b>70万热度</b>（昨日 133万），争议退潮。维持原判断，新入场者建议切科普/教育垂直。</li>
+    <li><b>AI 编程智能体落地培训</b>（11-28 机会2）：DSH 爆发是本条的最新 manifestation，已单独立项为今日机会1；《DeepSeek Harness 省 token 终极指南》10.2万 / 1430评（11-12）说明"成本优化"是新切口。</li>
+    <li><b>GEO / AI 搜索优化</b>：PH 上周榜第1 RankSpot <b>247票 / 126评</b> 仍在榜；B站《26年GEO3.0优化方法教程》<b>8.2万播放</b>（渡鸦摸鱼哥，02-08）、《315之后如何合规运营》8888播放（04-06）——国内已有玩家且涉合规监管，非新起量。</li>
+    <li><b>HN 首页第1《Audible removes download option for purchased audiobooks》1004分 / 405评</b>（11-28）——数字内容"所有权"焦虑全球升温，国内暂无对应可落地商机，仅记录。</li>
+    <li><b>抖音热榜季节性泛内容</b>：冬季穿搭 3 条进前50（淡人一周穿搭 924.5万 / 冬日cleanfit 913.5万 / 韩系低饱和 764.8万热度）、哈尔滨冰雪 2 条（冰封玫瑰 1101.1万 / 冰雪大世界 764.2万）——赛道泛滥，不建议立项。</li>
+    <li><b>银发经济</b>：B站《2026最大骗局，银发经济背后的逻辑是什么？》<b>98.3万 / 2.9万赞 / 1921评</b>（数据库kira，06-03）、《银发经济是个伪命题》<b>29.8万 / 1.4万赞 / 1552评</b>（10-08）——反向内容热度高于正向，行业信任度低，暂不建议进入。</li>
+    <li><b>知乎热榜第2《DeepSeek 将多个核心算子优化至华为昇腾 950》506万热度</b>——DeepSeek 品牌热度处于历史高位，是机会1 的宏观背书。</li>
   </ol>
 </div>
 
+<h2>Top3 推荐及理由</h2>
+<ol class="top3">
+  <li><b>DSH 插件 / Skill 开发与付费模板包（机会1）</b>——本日唯一「四源共振」的本月新起量：B站官方 625万播放背书 + 二创持续百万级（今日热门榜 3 条）+ 插件向内容评论率极高（59万播放 8264评）+ HN 747分 / GitHub「一切皆插件」。教程端已红海（4条百万级），但"自己开发插件"内容稀缺，一个余额挂件就能 64万播放。1–2人、&lt;500元、7–14天出首个插件，30天可出付费包；内容与产品双变现。合规红线：插件原创、不碰用户数据；「大肥鱼」形象仅做非商业引流。</li>
+  <li><b>一人公司 / OPC 开办·财税·获客 实战（机会2）</b>——供需错配最明显：工具端 650万播放已证明人群规模，而"注册、报税、拿钱、客户哪来"环节内容播放 &lt;200；《一人公司全攻略》赞率 4.0% 说明需求强烈。模板包（99–299）→ 咨询（300–800）→ 训练营（999–2999）三段变现，&lt;1000元 30天可开首期。合规红线：不涉无资质代账，申报交持证机构。</li>
+  <li><b>Gmail「Send as」停服迁移服务（机会3）</b>——截止日驱动的确定性需求，HN 220分/157评 + 四家以上厂商已在抢迁移流量，付费意愿明确；中文供给近乎空白，出海人群正好匹配。0成本、1–2周可接首单，适合作为出海向快速验证项目；窗口到 2027-01，需立即启动。</li>
+</ol>
+
+<h2>风险提示</h2>
 <div class="risk">
-  <strong>风险提示</strong><br>
-  本报告仅为公开信息挖掘整理，不构成任何投资建议，请你自行核验真实性、风险以及合规性。
+  <strong>本报告仅为公开信息挖掘整理，不构成任何投资建议，请你自行核验真实性、风险以及合规性。</strong><br>
+  所有互动数据为 2026-11-29 北京时间 08:00–08:45 各平台公开页面/接口抓取快照，平台算法与统计口径不同，数值可能随后变化；标注「估算」「未验证」的数据来自搜索引擎摘要或推算，未经直接核验。涉及 AI 产品生态（DSH、WorkBuddy、Claude Code 等）的机会受平台政策、IP 归属与接口变动影响较大；涉及财税、企业注册的咨询需遵守相关执业规定。
 </div>
 
-<h2>附：本次执行日志</h2>
+<h2>平台采集状态</h2>
 <table class="status">
-  <tr><th>平台</th><th>采集状态</th><th>说明</th></tr>
-  <tr><td>知乎</td><td class="mid">✅ 成功（有限制）</td><td>浏览器无登录态，热榜API返回401；改用 tophub.today 公开镜像抓取热榜50条（热度值真实），链接为知乎问题真实URL（发布前抽查）</td></tr>
-  <tr><td>B站</td><td class="ok">✅ 成功</td><td>排行榜API返回 -352 风控；改用浏览器桥接DOM抓取全站排行榜100条（播放/弹幕真实）+ 搜索8组（AI短剧 / 年终总结模板 / 空调移机坑 / 拿破仑夹克 / 纳米海绵微塑料 / Claude Code教程 / 楼板隔音 / 口播剪辑AI），全部引用链接 HTTP 200 验证</td></tr>
-  <tr><td>抖音</td><td class="ok">✅ 成功</td><td>浏览器桥接 hot 页DOM抓取热点视频25条（点赞/「人在看」真实）+ 热榜50条（热度值真实）；热榜词条无公开网页链接，以视频链接佐证</td></tr>
-  <tr><td>小红书</td><td class="mid">✅ 成功（有限制）</td><td>xiaohongshu-skills CLI 所需 XHS Bridge 扩展未连接（不可用）；改用浏览器桥接发现页游客态抓取28条笔记（标题/点赞真实，链接含xsec_token）；搜索需登录态，本次未采集</td></tr>
-  <tr><td>Hacker News</td><td class="ok">✅ 成功</td><td>Algolia API（Clash代理），首页30条 + 7日搜索3组（MCP / Claude Code / Show HN），分数/评论数真实</td></tr>
-  <tr><td>Product Hunt</td><td class="ok">✅ 成功</td><td>浏览器桥接首页实时榜：今日18条 + 昨日5条 + 上周5条 + 上月5条（票数/评论真实）；引用的8个产品页逐一浏览器打开验证标题一致</td></tr>
-  <tr><td>YouTube</td><td class="ok">✅ 成功</td><td>curl 被同意页拦截；浏览器桥接 trending 页 ytInitialData（lockupViewModel）解析22条，观看数真实</td></tr>
-  <tr><td>Reddit</td><td class="no">❌ 访问失败</td><td>JSON API 返回 HTML 拦截页（403）、页面显示「You've been blocked by network security」、RSS 404/429、redlib 镜像 429/410/验证页——四种方式全部失败，本次未采集该平台数据，未编造任何帖子链接</td></tr>
-  <tr><td>X</td><td class="no">❌ 访问失败</td><td>浏览器桥接 x.com/explore/trending 跳转登录页（无X登录态）；trends24 公开镜像显示美国趋势以 NFL 与 Black Friday（613K帖）为主，与商机关联弱，未据此立项</td></tr>
-  <tr><td>合规过滤</td><td class="ok">已执行</td><td>YouTube/B站 热门榜中多条「翻墙节点搭建」类视频（最高 253万观看）属违规范畴，已排除、不予推荐</td></tr>
+  <tr><th>平台</th><th>状态</th><th>说明</th></tr>
+  <tr><td>B站</td><td class="ok">✅ 成功</td><td>api.bilibili.com popular 接口热门榜50条（播放/点赞/评论真实）+ search 接口14组关键词 + view 接口逐条核验；引用链接 HTTP 200 验证</td></tr>
+  <tr><td>知乎</td><td class="ok">✅ 成功</td><td>api.zhihu.com topstory/hot-list 热榜50条（热度值/回答数真实）；search_v3 需登录未采集；问题页 curl 403 但为公开链接（浏览器可开）</td></tr>
+  <tr><td>抖音</td><td class="ok">✅ 成功</td><td>web_reader 抓取 www.douyin.com/hot 热榜50条（热度值真实）；搜索需登录未采集；热榜词条无公开网页链接</td></tr>
+  <tr><td>小红书</td><td class="mid">✅ 成功（有限制）</td><td>浏览器桥接发现页游客态抓取30条（标题/点赞真实）；笔记直链无 xsec_token 不可直接打开，仅以发现页作旁证；搜索登录墙；xiaohongshu-skills CLI 所需 XHS Bridge 扩展未连接</td></tr>
+  <tr><td>Hacker News</td><td class="ok">✅ 成功</td><td>Algolia API（Clash代理），首页30条 + 搜索6组，分数/评论数真实</td></tr>
+  <tr><td>Product Hunt</td><td class="ok">✅ 成功</td><td>浏览器桥接首页实时榜：今日16条 + 昨日5条 + 上周5条 + 上月5条（票数/评论真实）</td></tr>
+  <tr><td>YouTube</td><td class="ok">✅ 成功</td><td>results 页 ytInitialData 解析3组搜索约60条（观看数来自 videoRenderer / lockupViewModel 元数据）；热门榜未抓</td></tr>
+  <tr><td>Reddit</td><td class="no">❌ 访问失败</td><td>RSS 返回 Not Found/429、JSON API 403、浏览器「You've been blocked by network security」、old.reddit「blocked by network policy」、redlib 镜像 429/Anubis 验证——五种方式全部失败，本次未采集该平台数据；报告中 r/GMail 链接来自搜索引擎公开结果，未编造任何帖子数据</td></tr>
+  <tr><td>X</td><td class="no">❌ 访问失败</td><td>浏览器桥接 x.com/explore/tabs/trending 跳转登录页（无X登录态）；仅通过搜索引擎间接获取 1 条 YC 公开帖链接，无互动数据</td></tr>
+  <tr><td>合规过滤</td><td class="ok">已执行</td><td>B站/YouTube「副业」搜索中大量「网赚/灰产/AI 直播带货」类内容（含"灰产阿旺""做灰产的东叔"等）已排除；AI 玩具硬件（启动资金 &gt;5000）不符合门槛未立项；「可食用捏捏」家庭制售涉食品许可未立项</td></tr>
   <tr><td>GitHub</td><td class="ok">见任务 issue</td><td>index.html 已更新，commit / push 结果（hash 与推送状态）记录于任务 issue 执行日志</td></tr>
   <tr><td>企业微信</td><td class="ok">见任务 issue</td><td>仅推送【商机侦察日报已更新】+ 公网URL；推送结果记录于任务 issue 执行日志</td></tr>
 </table>
 
-<footer>商机雷达 · 自动生成于 2026-11-28 · Business Scout Daily</footer>
+<footer>商机雷达 · 自动生成于 2026-11-29 · Business Scout Daily</footer>
 </div>
 </body>
 </html>
